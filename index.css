@@ -1,0 +1,147 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: sans-serif;
+    background: rgb(230, 229, 229);
+
+}
+#header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    background-color: antiquewhite;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-right: 45px;
+    flex-wrap: wrap;
+}
+#header #header-img{
+    width: 280px;
+}
+#header #nav-bar{
+    display: flex;
+    gap: 5px;
+}
+#header #nav-bar .nav-link{
+    margin: 5px;
+    text-decoration: none;
+    color: #000;
+    font-size: 17px;
+    margin-right: 20px;
+}
+
+form{
+    text-align: center;
+    margin: 25px;
+    padding: 25px;
+}
+form header{
+    font-size: 25px;
+    margin: 10px;
+    font-weight: bold;
+}
+form input[type="email"]{
+    width: 90%;
+    font-size: 18px;
+    padding: 6px;
+    margin: 15px;
+}
+form input[type="submit"]{
+    background-color: orange;
+    padding:12px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    opacity: 0.8;
+}
+form input[type="submit"]:hover{
+    opacity: 1;
+}
+
+.block{
+    display: flex;
+    gap: 80px;
+    margin: 50px 30px;
+}
+.block i{
+   font-size: 60px;
+   width: 40px;
+    color: orange;
+}
+.block b{
+    font-size: 25px;
+}
+.how-it-works{
+    margin: 10px;
+}
+
+
+
+#prices{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+    margin: 10px;
+}
+
+#prices .card{
+    text-align: center;
+    border: 2px solid black;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+@media(max-width: 761px){
+    #prices{
+        grid-template-columns: 1fr;
+    }
+}
+.card header{
+    background: rgb(187, 186, 186);
+    padding: 10px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    font-weight: bold;
+}
+.card .price{
+    margin: 10px;
+    font-weight: bold;
+    font-size: 20px;
+}
+.card p{
+    margin: 10px;
+    line-height: 1.4;
+}
+.card button{
+    margin-bottom: auto;
+    margin: 8px;
+    padding: 10px;
+    background-color: orange;
+    border: none;
+    cursor: pointer;
+}
+
+footer{
+    padding: 12px;
+    text-align: center;
+    background-color: rgb(187, 186, 186);
+    /* background-color: antiquewhite; */
+}
+footer a{
+    text-decoration: none;
+    color: #000;
+    margin: 10px;
+    margin-right: auto;
+}
+footer p{
+
+    font-size: 15px;
+    color: rgb(73, 73, 73);
+    
+
+}
